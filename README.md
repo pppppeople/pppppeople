@@ -9,7 +9,7 @@ Too many projects, too little time.
 
 ## Quest Log
 
-| Item&nbsp;slot | Repo | Quest | State |
+| Item | Repo | Quest | State |
 | :-: | :--- | :--- | :--- |
 | <img src="assets/stamp.png" width="64" alt="Hand-drawn approval stamp"> | [agent-decision-queue](https://github.com/pppppeople/agent-decision-queue) | Lists calls AI leaves to you. | your call |
 | <img src="assets/alarm.png" width="64" alt="Alarm clock at midnight"> | [quota-nightshift](https://github.com/pppppeople/quota-nightshift) | Plans fixes while you sleep. | no push |
